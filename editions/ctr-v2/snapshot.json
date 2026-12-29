@@ -1,0 +1,16 @@
+{
+  "edition": "ctr-v2",
+  "complete": true,
+  "pod": {
+    "name": "worker-api",
+    "runAsNonRoot": true,
+    "allowPrivilegeEscalation": false,
+    "capabilitiesAdd": [],
+    "capabilitiesDrop": [
+      "ALL"
+    ],
+    "seccompProfile": "RuntimeDefault",
+    "hostPathMounts": [],
+    "servesHttp": true
+  }
+}

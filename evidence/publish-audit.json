@@ -1,0 +1,26 @@
+{
+  "ctr-v1": {
+    "ok": true,
+    "verified": true,
+    "license": "Apache-2.0",
+    "stateRoot": "sha256-e32eb1b07de7452a83e69822e61dc608d458e1e229dacd20196b87886a2ba50a",
+    "sha256": "70446cda1ac631341ddf96cd0072d5449c1e30384c51361e75c77250f331f77d",
+    "chunks": 2,
+    "scopes": [
+      "security"
+    ],
+    "findingsCount": 0
+  },
+  "ctr-v2": {
+    "ok": true,
+    "verified": true,
+    "license": "Apache-2.0",
+    "stateRoot": "sha256-08d44ef2b5e0f8980347c8d67e44f8e88b1beae35ab7d5a5fa77bbe2ad5438ea",
+    "sha256": "afe7f7d64be0d933779f2cb98e527e30ba5f851960d097d7c161a422794e2867",
+    "chunks": 2,
+    "scopes": [
+      "security"
+    ],
+    "findingsCount": 0
+  }
+}

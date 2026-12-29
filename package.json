@@ -1,0 +1,10 @@
+{
+  "name": "knolo-container-escape-seccomp-replay",
+  "version": "1.0.0",
+  "description": "Deterministic container-to-host privilege escape solver (docker.sock + CAP_SYS_ADMIN + Unconfined seccomp) & dual-edition Knolo V5 Knowledge Pack (Apache-2.0, Lane 3 for HiveForensics-AI/knolo-core#294).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/solver.test.mjs"
+  }
+}

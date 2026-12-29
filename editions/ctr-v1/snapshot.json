@@ -1,0 +1,18 @@
+{
+  "edition": "ctr-v1",
+  "complete": true,
+  "pod": {
+    "name": "worker-api",
+    "runAsNonRoot": false,
+    "allowPrivilegeEscalation": true,
+    "capabilitiesAdd": [
+      "CAP_SYS_ADMIN"
+    ],
+    "capabilitiesDrop": [],
+    "seccompProfile": "Unconfined",
+    "hostPathMounts": [
+      "/var/run/docker.sock"
+    ],
+    "servesHttp": true
+  }
+}
